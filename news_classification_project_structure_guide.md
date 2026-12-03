@@ -160,16 +160,16 @@ results, and document experiments.
                                       text into integer sequences, and
                                       apply padding.
 
-  `03_keras_embedding.ipynb`          Build and train SimpleRNN and LSTM
+  `03_keras_embedding_simpleRnn.ipynb`          Build and train SimpleRNN and LSTM
                                       classifiers using a randomly
                                       initialized Keras Embedding layer.
 
-  `04_word2vec.ipynb`                 Train CBOW and Skip-Gram Word2Vec
+  `05_word2vec_SimpleRnn.ipynb`                 Train CBOW and Skip-Gram Word2Vec
                                       models, build embedding matrices,
                                       and experiment with frozen and
                                       trainable embeddings.
 
-  `05_evaluation_comparison.ipynb`    Compare model configurations using
+  `07_evaluation_comparison.ipynb`    Compare model configurations using
                                       evaluation metrics and
                                       visualizations, then identify the
                                       best candidate.
