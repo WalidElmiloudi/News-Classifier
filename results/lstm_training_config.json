@@ -1,0 +1,16 @@
+{
+    "model": "LSTM",
+    "vocab_size": 61478,
+    "embedding_dim": 100,
+    "max_sequence_length": 100,
+    "num_classes": 4,
+    "lstm_units": 128,
+    "dense_units": 64,
+    "dropout": 0.3,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "epochs": 15,
+    "early_stopping_patience": 3,
+    "random_state": 42
+}
