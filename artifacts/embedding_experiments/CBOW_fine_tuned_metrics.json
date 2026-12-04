@@ -1,0 +1,10 @@
+{
+    "experiment": "CBOW_fine_tuned",
+    "embedding": "CBOW",
+    "trainable": true,
+    "accuracy": 0.8036666666666666,
+    "precision_macro": 0.8075733672460323,
+    "recall_macro": 0.8036666666666666,
+    "f1_macro": 0.8047990307437558,
+    "epochs_trained": 7
+}
