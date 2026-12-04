@@ -1,0 +1,57 @@
+{
+    "shared_hyperparameters": {
+        "vector_size": 100,
+        "window": 5,
+        "min_count": 2,
+        "epochs": 10,
+        "workers": 4,
+        "seed": 42,
+        "sample": 0.001,
+        "negative": 5,
+        "ns_exponent": 0.75
+    },
+    "cbow": {
+        "vector_size": 100,
+        "window": 5,
+        "min_count": 2,
+        "epochs": 10,
+        "workers": 4,
+        "seed": 42,
+        "sample": 0.001,
+        "negative": 5,
+        "ns_exponent": 0.75,
+        "sg": 0
+    },
+    "skipgram": {
+        "vector_size": 100,
+        "window": 5,
+        "min_count": 2,
+        "epochs": 10,
+        "workers": 4,
+        "seed": 42,
+        "sample": 0.001,
+        "negative": 5,
+        "ns_exponent": 0.75,
+        "sg": 1
+    },
+    "parameter_descriptions": {
+        "vector_size": "Dimension of each word embedding vector.",
+        "window": "Maximum distance between the current and predicted context words.",
+        "min_count": "Minimum frequency required for a word to enter the vocabulary.",
+        "epochs": "Number of complete training passes over the corpus.",
+        "workers": "Number of CPU worker threads.",
+        "seed": "Random seed used for reproducibility.",
+        "sample": "Threshold for downsampling frequent words.",
+        "negative": "Number of negative samples used during training.",
+        "ns_exponent": "Controls the negative-sampling distribution.",
+        "sg": "Architecture: 0 = CBOW, 1 = Skip-Gram."
+    },
+    "vocabulary_strategy": {
+        "corpus": "Training corpus only",
+        "min_count": 2,
+        "build_vocabulary": "Word2Vec.build_vocab(sentences)",
+        "unknown_words": "Words not present in the learned vocabulary cannot be retrieved.",
+        "validation_test": "Validation and test data are not used to build the vocabulary.",
+        "shared_vocabulary": "Both CBOW and Skip-Gram use the same training corpus and vocabulary settings."
+    }
+}

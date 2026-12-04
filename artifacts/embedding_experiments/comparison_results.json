@@ -1,0 +1,42 @@
+[
+    {
+        "experiment": "CBOW_frozen",
+        "embedding": "CBOW",
+        "trainable": false,
+        "accuracy": 0.7887222222222222,
+        "precision_macro": 0.7907047493007222,
+        "recall_macro": 0.7887222222222222,
+        "f1_macro": 0.7886309812009656,
+        "epochs_trained": 4
+    },
+    {
+        "experiment": "CBOW_fine_tuned",
+        "embedding": "CBOW",
+        "trainable": true,
+        "accuracy": 0.8036666666666666,
+        "precision_macro": 0.8075733672460323,
+        "recall_macro": 0.8036666666666666,
+        "f1_macro": 0.8047990307437558,
+        "epochs_trained": 7
+    },
+    {
+        "experiment": "SkipGram_frozen",
+        "embedding": "SkipGram",
+        "trainable": false,
+        "accuracy": 0.8818333333333334,
+        "precision_macro": 0.885368372148309,
+        "recall_macro": 0.8818333333333334,
+        "f1_macro": 0.8811779331093846,
+        "epochs_trained": 7
+    },
+    {
+        "experiment": "SkipGram_fine_tuned",
+        "embedding": "SkipGram",
+        "trainable": true,
+        "accuracy": 0.8632222222222222,
+        "precision_macro": 0.8727727453046368,
+        "recall_macro": 0.8632222222222222,
+        "f1_macro": 0.8647685990239666,
+        "epochs_trained": 8
+    }
+]

@@ -1,0 +1,10 @@
+{
+    "experiment": "SkipGram_fine_tuned",
+    "embedding": "SkipGram",
+    "trainable": true,
+    "accuracy": 0.8632222222222222,
+    "precision_macro": 0.8727727453046368,
+    "recall_macro": 0.8632222222222222,
+    "f1_macro": 0.8647685990239666,
+    "epochs_trained": 8
+}
