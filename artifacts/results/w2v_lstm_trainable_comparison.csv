@@ -1,0 +1,5 @@
+experience,trainable,epochs_run,best_val_acc,test_loss,test_acc
+lstm_cbow_frozen,False,9,0.9159,0.2584,0.9146
+lstm_cbow_finetuned,True,6,0.9198,0.2494,0.9194
+lstm_skipgram_frozen,False,15,0.9271,0.2209,0.9252
+lstm_skipgram_finetuned,True,6,0.9225,0.2403,0.9227
