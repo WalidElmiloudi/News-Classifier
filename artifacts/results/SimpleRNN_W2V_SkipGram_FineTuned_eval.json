@@ -1,0 +1,33 @@
+{
+    "model": "SimpleRNN_W2V_SkipGram_FineTuned",
+    "accuracy": 0.8687,
+    "precision_macro": 0.879,
+    "recall_macro": 0.8687,
+    "f1_macro": 0.8704,
+    "confusion_matrix": [
+        [
+            3649,
+            140,
+            602,
+            109
+        ],
+        [
+            77,
+            4151,
+            108,
+            164
+        ],
+        [
+            68,
+            26,
+            4097,
+            309
+        ],
+        [
+            62,
+            17,
+            681,
+            3740
+        ]
+    ]
+}

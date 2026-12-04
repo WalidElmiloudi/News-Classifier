@@ -1,0 +1,6 @@
+model,accuracy,precision_macro,recall_macro,f1_macro
+LSTM_W2V_SkipGram_Frozen,0.9226,0.923,0.9226,0.9225
+SimpleRNN_W2V_SkipGram_Frozen,0.8796,0.883,0.8796,0.8787
+SimpleRNN_W2V_SkipGram_FineTuned,0.8687,0.879,0.8687,0.8704
+SimpleRNN_Keras,0.8672,0.8662,0.8672,0.8663
+SimpleRNN_W2V_CBOW_Frozen,0.7824,0.7859,0.7824,0.7822
