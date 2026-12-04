@@ -39,6 +39,8 @@ env/
 # DATASETS
 # ==========================================
 
+data/
+
 data/raw/*
 !data/raw/.gitkeep
 
@@ -49,10 +51,7 @@ data/processed/*
 # TRAINED MODELS
 # ==========================================
 
-models/*
-!models/.gitkeep
-!models/**/
-!models/**/.gitkeep
+models/
 
 # ==========================================
 # GENERATED ARTIFACTS
