@@ -39,6 +39,8 @@ env/
 # DATASETS
 # ==========================================
 
+data/
+
 data/raw/*
 !data/raw/.gitkeep
 
