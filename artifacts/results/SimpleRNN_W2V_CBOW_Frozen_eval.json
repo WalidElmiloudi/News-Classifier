@@ -1,0 +1,33 @@
+{
+    "model": "SimpleRNN_W2V_CBOW_Frozen",
+    "accuracy": 0.7824,
+    "precision_macro": 0.7859,
+    "recall_macro": 0.7824,
+    "f1_macro": 0.7822,
+    "confusion_matrix": [
+        [
+            3564,
+            180,
+            526,
+            230
+        ],
+        [
+            325,
+            4016,
+            39,
+            120
+        ],
+        [
+            210,
+            85,
+            2893,
+            1312
+        ],
+        [
+            142,
+            214,
+            533,
+            3611
+        ]
+    ]
+}
