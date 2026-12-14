@@ -1,10 +1,6 @@
 {
     "experiment": "SkipGram_frozen",
-    "embedding": "SkipGram",
-    "trainable": false,
-    "accuracy": 0.8818333333333334,
-    "precision_macro": 0.885368372148309,
-    "recall_macro": 0.8818333333333334,
-    "f1_macro": 0.8811779331093846,
-    "epochs_trained": 7
+    "accuracy": 0.8755,
+    "f1_macro": 0.8747611931262034,
+    "epochs": 6
 }
